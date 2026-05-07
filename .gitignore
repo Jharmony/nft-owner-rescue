@@ -1,0 +1,56 @@
+.env
+.env.*
+!.env.example
+
+# Secrets / key material
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.seed
+**/secrets/**
+**/keys/**
+
+# Node / package managers
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+
+# Logs / runtime files
+logs/
+*.log
+*.pid
+*.pid.lock
+
+# Build / coverage / cache
+dist/
+build/
+out/
+coverage/
+.nyc_output/
+.cache/
+.eslintcache
+.parcel-cache/
+.turbo/
+.next/
+.nuxt/
+.svelte-kit/
+.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.vscode/
+.idea/
+*.iml
+
+# Local-only workspace scripts
+scripts/experimental/
+private/

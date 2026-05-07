@@ -1,0 +1,17 @@
+{
+  "name": "nft-owner-rescue",
+  "version": "1.0.0",
+  "description": "Flashbots bundle to rescue NFT ownership from compromised wallet",
+  "main": "rescue.js",
+  "type": "commonjs",
+  "scripts": {
+    "rescue": "node rescue.js",
+    "sweep": "node sweep-tokens.js",
+    "sweep:nfts": "node sweep-nfts.js"
+  },
+  "dependencies": {
+    "@flashbots/ethers-provider-bundle": "0.6.2",
+    "dotenv": "^16.3.1",
+    "ethers": "^5.7.2"
+  }
+}
