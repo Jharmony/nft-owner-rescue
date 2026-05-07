@@ -150,7 +150,7 @@ Order can vary with your threat model; the above minimizes “still owner on a c
 
 5. **Optional**: set **`RELAYS`** to a comma-separated list if you use multiple builders/relays.
 
-6. **Run** the appropriate **`npm run`** command and watch logs until **`✅ INCLUDED`** or a clear exit message.
+6. **Run** the appropriate **`npm run`** command and watch logs until **`INCLUDED`** or a clear exit message.
 
 7. **Verify on Etherscan** (or your explorer) that state changed as expected.
 
@@ -279,7 +279,7 @@ npm run sweep:nfts
 
 ## Author
 
-- X: `https://x.com/perse`
+- X: `https://x.com/true_jdharmony`
 
 If this helped you recover ownership or assets, a follow or share is appreciated.
 
